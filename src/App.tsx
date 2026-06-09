@@ -104,11 +104,11 @@ const testimonials = [
 ];
 
 const team = [
-  { name: "Kaudha Persis Ruth", role: "Founder and family vision & Executive Director", image: "/images/ruth.jpg" },
-  { name: "Cindy K.", role: "Village coordinator", image: "/images/cindy.jpg" },
-  { name: "Cyril R.", role: "Treasurer", image: "/images/cyril.jpg" },
-  { name: "Joshua M.", role: "Trustees and donor care", image: "/images/joshua.jpg" },
-  { name: "Charity K.", role: "Secretary", image: "/images/charity.jpeg" },
+  { name: "Kaudha Persis Ruth", role: "Founder and family vision & Executive Director", image: "/images/ruth.jpg"},
+  { name: "Cindy K.", role: "Village coordinator", image: "/images/cindy.jpg"},
+  { name: "Cyril R.", role: "Treasurer", image: "/images/cyril.jpg"},
+  { name: "Joshua M.", role: "Trustees and donor care", image: "/images/joshua.jpg"},
+  { name: "Charity K.", role: "Secretary", image: "/images/charity.jpeg"},
 ];
 
 
